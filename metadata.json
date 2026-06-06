@@ -1,0 +1,6 @@
+{
+  "name": "Ice Cafe",
+  "description": "Premium, Instagram-worthy sub-zero coffee experience with an interactive digital menu, sub-zero philosophy, and flagship location guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #006591;
+  --color-primary-light: #0ea5e9;
+  --color-cyan-glow: #00abbb;
+  --color-frost-bg: #f7f9fb;
+  --color-frost-dark: #191c1e;
+  --color-frost-slate: #565e74;
+}
+
+/* Custom Utilities & Effects */
+.glass-panel {
+  backdrop-filter: blur(16px);
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 8px 32px 0 rgba(14, 165, 233, 0.05);
+}
+
+.dark .glass-panel {
+  backdrop-filter: blur(16px);
+  background: rgba(25, 28, 30, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.glass-panel-heavy {
+  backdrop-filter: blur(28px);
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.dark .glass-panel-heavy {
+  backdrop-filter: blur(28px);
+  background: rgba(20, 22, 23, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glow-azure {
+  box-shadow: 0 0 25px rgba(14, 165, 233, 0.15);
+}
+
+.glow-cyan-neon {
+  box-shadow: 0 0 35px rgba(0, 171, 187, 0.25);
+}
+
+.text-ice-gradient {
+  background: linear-gradient(135deg, #006591, #00abbb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-glacial-gradient {
+  background: linear-gradient(135deg, #f7f9fb 0%, #eceef0 100%);
+}
+
+.dark .bg-glacial-gradient {
+  background: linear-gradient(135deg, #101213 0%, #191c1e 100%);
+}
+
+.text-stroke-ice {
+  text-shadow: 0 0 10px rgba(0, 171, 187, 0.2);
+}
+
+@keyframes slow-zoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.08); }
+}
+
+.animate-slow-zoom {
+  animation: slow-zoom 20s infinite alternate cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f7f9fb;
+}
+.dark ::-webkit-scrollbar-track {
+  background: #191c1e;
+}
+::-webkit-scrollbar-thumb {
+  background: #00abbb;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #006591;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f7f9fb;
+  color: #191c1e;
+}
+.dark body {
+  background-color: #191c1e;
+  color: #f7f9fb;
+}
+
